@@ -1,0 +1,104 @@
+/*
+ * Prism.js – Aegis Dark Theme
+ * Matches the dark glass-panel aesthetic of the Aegis AI UI.
+ * Colour palette inspired by One Dark / GitHub Dark Dimmed.
+ */
+
+code[class*="language-"],
+pre[class*="language-"] {
+  color: #c9d1d9;                /* base text          */
+  font-family: 'Fira Code', 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, monospace;
+  font-size: 0.8125rem;          /* 13px               */
+  line-height: 1.65;
+  text-align: left;
+  white-space: pre;
+  word-spacing: normal;
+  word-break: normal;
+  tab-size: 2;
+  hyphens: none;
+  background: transparent;
+}
+
+/* ── Token colours ───────────────────────────────────────────────── */
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #6e7681;                /* grey / muted       */
+  font-style: italic;
+}
+
+.token.punctuation {
+  color: #8b949e;
+}
+
+.token.namespace {
+  opacity: 0.8;
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.deleted {
+  color: #79c0ff;                /* cyan-blue          */
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted {
+  color: #7ee787;                /* green              */
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string {
+  color: #d2a8ff;                /* purple             */
+}
+
+.token.atrule,
+.token.attr-value,
+.token.keyword {
+  color: #ff7b72;                /* red / coral        */
+}
+
+.token.function,
+.token.class-name {
+  color: #ffa657;                /* orange             */
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+  color: #f0c674;                /* yellow             */
+}
+
+.token.important,
+.token.bold {
+  font-weight: bold;
+}
+
+.token.italic {
+  font-style: italic;
+}
+
+.token.entity {
+  cursor: help;
+}
+
+/* ── Selection ───────────────────────────────────────────────────── */
+
+pre[class*="language-"]::selection,
+pre[class*="language-"] ::selection,
+code[class*="language-"]::selection,
+code[class*="language-"] ::selection {
+  background: rgba(0, 212, 195, 0.15);   /* teal highlight     */
+}
